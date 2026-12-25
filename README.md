@@ -1,5 +1,13 @@
 # MobilityForCO2Prediction 
-This is the repository for all the data and code for reproducing the analysis in the manuscript: Wang MN, Zhang XZ, Tan SY, Zhang Q, Sai B, Cai MS, Guo SH, Wrathall D, Obersteiner M, Li MJ, Liu Z, Chen XH, and Lu X. Inferring Carbon Emissions from Human Mobility Data. 2023, under review. 
+
+![Uploading graphical-abstract.png…]()
+
+This repository provides the main code and processed data in our paper. The two Jupyter notebooks show how to estimate daily CO₂ emissions across 366 cities in China using mobility network features, population, and geographic coordinates.
+
+Citation: Wang, M., Zhang, X., Tan, S., Zhang, Q., Sai, B., Cai, M., Guo, S., Yao, W., Wrathall, D., Obersteiner, M., Li, M., Qiu, S., Chen, X., & Lu, X. (2026). Inferring carbon emissions from human mobility data. The Innovation, 7(11), 101501.
+Full article: https://doi.org/10.1016/j.xinn.2026.101501
+Supplemental information: https://ars.els-cdn.com/content/image/1-s2.0-S2666675826002481-mmc1.pdf
+
 ## Computational environment
 
 ```
