@@ -1,14 +1,13 @@
 # MobilityForCO2Prediction 
 
-![Uploading graphical-abstract.png…]()
-
 This repository provides the main code and processed data in our paper. The two Jupyter notebooks show how to estimate daily CO₂ emissions across 366 cities in China using mobility network features, population, and geographic coordinates.
 
 **Citation:** Wang, M., Zhang, X., Tan, S., Zhang, Q., Sai, B., Cai, M., Guo, S., Yao, W., Wrathall, D., Obersteiner, M., Li, M., Qiu, S., Chen, X., & Lu, X. (2026). Inferring carbon emissions from human mobility data. *The Innovation, 7*(11), 101501.\
 **Full article:** <https://doi.org/10.1016/j.xinn.2026.101501>\
 **Supplemental information:** <https://ars.els-cdn.com/content/image/1-s2.0-S2666675826002481-mmc1.pdf>
 
-[![Graphical abstract showing how human mobility networks inform CO₂ emission estimates across sectors, with predicted emissions compared against GRACED.](assets/graphical-abstract.png)](https://doi.org/10.1016/j.xinn.2026.101501)
+(graphical-abstract.png)](https://doi.org/10.1016/j.xinn.2026.101501)
+*Graphical abstract from [Wang et al. (2026)](https://doi.org/10.1016/j.xinn.2026.101501). © 2026 The Authors. Reproduced unchanged under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/).*
 
 
 # Run the notebooks
